@@ -1,16 +1,14 @@
 {
-    "address": "TW63guytLiXrGU9KrVgduoHRXaubaUkn3T",
-    "symbol": "Huobi 2nd Space",
-    "name": "Huobi 2nd Space Club",
+    "address": "0x29e37A9338618D9A8c3E82f529364575568726Bb",
+    "symbol": "USD1",
+    "name": "World Liberty Financial/USDT",
     "decimals": 6,
-    "logoURI": "https://hbg-prod-fed-public.hbfile.net/nuwa/static/prod/56020150-434a-46af-9eaa-fe1ed404c12b.gif",
-    "homepage": "https://www.huobi.com/",
+    "logoURI": "",
+    "homepage": "https://www.coingecko.com/en/coins/usd1-wlfi",
     "existingMarkets": [
         {
-            "source": "ApeNFT",
-            "pairs": [
-                "Huobi 2nd Space/USDT",
-                "Huobi 2nd Space/TRX"
+            "source": "World Liberty Financial/USDT",
+            "USA": [
             ]
         }
   ]
