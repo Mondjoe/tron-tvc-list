@@ -6,33 +6,21 @@ Follow the steps below to add a new token：
 2) change the JSON file `tokenlist.json`, adding such as: (PLEASE DO NOT REMOVE EXISITING TOKENS)
 ```
 {
-      "address": "TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7",
-      "symbol": "WIN",
-      "name": "WINkLink",
+      "address": "TR4jhM7ZvM6hWK5jJKezB7UFqZbEJYkecp",
+      "symbol": "USD1",
+      "name": "USD1",
       "decimals": 6,
-      "logoURI": "https://coin.top/profile_images/JKtJTydD_400x400.jpg",
-      "homepage": "https://winklink.org/",
-      "MarketCapLink": "https://coinmarketcap.com/currencies/wink/",
+      "logoURI": "ipfs://bafybeiht2hm7vw64bef3xm7sfdvi-wym6nolfj3uracgj7xnyj2xldsrwd4",
+      "homepage": "https://www.geckoterminal.com/",
+      "MarketCapLink": "https://coinmarketcap.com/",
       "existingMarkets": [
           {
-              "source": "Binance",
-              "pairs": [
-                  "WIN/USDT",
-                  "WIN/BUSD",
-                  "WIN/BNB",
-                  "WIN/USDC"
+              "source": "USD",
+              "USA": [
+                  "USD1/USDT",
               ]
           },
           {
-              "source": "Poloniex",
-              "pairs": [
-                  "WIN/USDT"
-              ]
-          },
-          {
-              "source": "KuCoin",
-              "pairs": [
-                  "WIN/USDT"
               ]
           }
     ]
